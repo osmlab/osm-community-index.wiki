@@ -3,11 +3,8 @@
 
 ## For Contributors
 - [Contributing to the index](Contributing)
-- [Translations](Translations)
-
-## Advanced Topics
 - [Feature Files (geofences)](Feature-Files)
-- [Property Reference](Property-Reference)
+- [Translations](Translations)
 
 ## For Developers
 Information for developers using the name-suggestion-index in another project.
