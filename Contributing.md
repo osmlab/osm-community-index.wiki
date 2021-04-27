@@ -116,29 +116,29 @@ Each resource must have a `type`. The following values are supported:
 
 Type | Icon | Description
 :--- | :--- | :----------
- `aparat` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/aparat.svg"/> </sub> | An [Aparat](https://www.aparat.com/) video channel. `account` should contain the channel name.
- `discord` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/discord.svg"/> </sub> | A [Discord](https://discordapp.com/) chat server. `account` should contain the server name.
+ `aparat` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/aparat.svg"/> </sub> | An [Aparat](https://www.aparat.com/) video channel.<br/>`account` should contain the channel name.
+ `discord` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/discord.svg"/> </sub> | A [Discord](https://discordapp.com/) chat server.<br/>`account` should contain the server name.
  `discourse` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/discourse.svg"/> </sub> | A [Discourse](https://www.discourse.org/) forum.
- `facebook` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/facebook.svg"/> </sub> | A [Facebook](https://facebook.com) group/account. `account` should contain the group/account name.
- `forum` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/forum.svg"/> </sub> | A generic web forum (e.g. a group on https://forum.openstreetmap.org/). For forums hosted on https://forum.openstreetmap.org, `account` should contain the numeric forum identifier.
- `github` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/github.svg"/> </sub> | A [GitHub](https://github.com) organization. `account` should contain the organization name.
- `gitlab` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/gitlab.svg"/> </sub> | A [GitLab](https://gitlab.com) organization. `account` should contain the organization name.
+ `facebook` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/facebook.svg"/> </sub> | A [Facebook](https://facebook.com) group/account.<br/>`account` should contain the group/account name.
+ `forum` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/forum.svg"/> </sub> | A generic web forum (e.g. a group on https://forum.openstreetmap.org/).<br/>For forums hosted on https://forum.openstreetmap.org, `account` should contain the numeric forum identifier.
+ `github` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/github.svg"/> </sub> | A [GitHub](https://github.com) organization.<br/>`account` should contain the organization name.
+ `gitlab` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/gitlab.svg"/> </sub> | A [GitLab](https://gitlab.com) organization.<br/>`account` should contain the organization name.
  `group` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/group.svg"/> </sub> | A generic non-OpenStreetMap local group with a `url` (e.g. [Maptime](http://maptime.io/) chapter).
- `irc` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/irc.svg"/> </sub> | An IRC channel.  `url` should be a clickable web join link, server details can go in `description`. `account` should contain the channel name (without leading '#').
- `mailinglist` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/mailinglist.svg"/> </sub> | A mailing list.  `url` should be a link to the listinfo page, e.g. `https://lists.openstreetmap.org/listinfo/talk-et`.  `account` should contain the mailing list name (e.g. 'talk-et').
- `matrix` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/matrix.svg"/> </sub> | A [Matrix](https://matrix.org/) chat, e.g. [Riot Chat](https://matrix.org/docs/projects/client/riot.html). For resources available via the `matrix.org` server, `account` should contain the room or community identifier (with leading '#' or '+' as needed).
- `meetup` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/meetup.svg"/> </sub> | A [Meetup](https://www.meetup.com/) group. `account` should contain the group account name.
+ `irc` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/irc.svg"/> </sub> | An IRC channel.<br/>`url` should be a clickable web join link, server details can go in `description`.<br/>`account` should contain the channel name (without leading '#').
+ `mailinglist` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/mailinglist.svg"/> </sub> | A mailing list.<br/>`url` should be a link to the listinfo page, e.g. `https://lists.openstreetmap.org/listinfo/talk-et`.<br/>`account` should contain the mailing list name (e.g. 'talk-et').
+ `matrix` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/matrix.svg"/> </sub> | A [Matrix](https://matrix.org/) chat, e.g. [Riot Chat](https://matrix.org/docs/projects/client/riot.html).<br/>For resources available via the `matrix.org` server, `account` should contain the room or community identifier (with leading '#' or '+' as needed).
+ `meetup` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/meetup.svg"/> </sub> | A [Meetup](https://www.meetup.com/) group.<br/>`account` should contain the group account name.
  `osm` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/osm.svg"/> </sub> | A url for an OpenStreetMap group.
  `osm-lc` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/osm-lc.svg"/> </sub> | A url for an official OpenStreetMap [Local Chapter](https://wiki.openstreetmap.org/wiki/Foundation/Local_Chapters).
- `reddit` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/reddit.svg"/> </sub> | A subreddit on [Reddit](http://reddit.com). `account` should contain the subreddit name (without leading '/r/').
- `slack` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/slack.svg"/> </sub> | A [Slack](https://slack.com) workspace. `url` should link to the workspace itself, and `signupUrl` can link to an inviter service (see example above).
- `telegram` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/telegram.svg"/> </sub> | A [Telegram](https://telegram.org/) channel/group. `account` should contain the channel/group name.
- `twitter` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/twitter.svg"/> </sub> | A [Twitter](https://twitter.com) account. `account` should contain account name (without leading '@').
+ `reddit` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/reddit.svg"/> </sub> | A subreddit on [Reddit](http://reddit.com).<br/>`account` should contain the subreddit name (without leading '/r/').
+ `slack` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/slack.svg"/> </sub> | A [Slack](https://slack.com) workspace.<br/>`url` should link to the workspace itself, and `signupUrl` can link to an inviter service (see example above).
+ `telegram` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/telegram.svg"/> </sub> | A [Telegram](https://telegram.org/) channel/group.<br/>`account` should contain the channel/group name.
+ `twitter` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/twitter.svg"/> </sub> | A [Twitter](https://twitter.com) account.<br/>`account` should contain account name (without leading '@').
  `url` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/url.svg"/> </sub> | A generic catchall for anything with a `url`.
- `wiki` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/wiki.svg"/> </sub> | An OpenStreetMap [wiki project page](https://wiki.openstreetmap.org/wiki/List_of_territory_based_projects)
- `xmpp` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/xmpp.svg"/> </sub> | An XMPP/Jabber channel.  `url` should be a clickable web join link, server details can go in `description`.
+ `wiki` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/wiki.svg"/> </sub> | An OpenStreetMap [WikiProject page](https://wiki.openstreetmap.org/wiki/List_of_territory_based_projects)
+ `xmpp` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/xmpp.svg"/> </sub> | An XMPP/Jabber channel.<br/>`url` should be a clickable web join link, server details can go in `description`.
  `youthmappers` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/youthmappers.svg"/> </sub> | A [YouthMappers](https://www.youthmappers.org/) chapter.
- `youtube` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/youtube.svg"/> </sub> | A [YouTube](https://youtube.com) channel. `account` should contain the channel name.
+ `youtube` | <sub><img width="20" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/youtube.svg"/> </sub> | A [YouTube](https://youtube.com) channel.<br/>`account` should contain the channel name.
 
 &nbsp;
 
@@ -148,6 +148,16 @@ The `strings` object contains text strings that describe the community resource.
 Strings should be supplied in US English, and they will be sent to Transifex for translation to other languages.
 (see [Translations](Translations))
 
+```js
+"strings": {
+  "community": "OpenStreetMap US",
+  "description": "All are welcome! Sign up at {signupUrl}",
+  "signupUrl": "https://slack.openstreetmap.us/",
+  "url": "https://osmus.slack.com"
+}
+```
+
+Properties:
 * __`community`__ - (optional) Display name for the community (e.g. "OpenStreetMap Ethiopia")
 * __`name`__ - (optional) Display name for this community resource (e.g. "OpenStreetMap Ethiopia on Facebook")
 * __`description`__ - (optional) One line description of the community resource
@@ -181,7 +191,7 @@ Many resource types support _default string values_ found in [`defaults.json`](h
 …
 ```
 
-Although all string properties are optional, **each resource must be able to resolve a `name` and `description`**, either by specifying them directly or generating them from default values and replacement tokens.
+Although all string properties are optional, **each resource must be able to resolve a `name` and `description`**, either by specifying these strings directly or generating them from default values and replacement tokens.
 
 &nbsp;
 
@@ -189,6 +199,13 @@ Although all string properties are optional, **each resource must be able to res
 
 Each community resource should have at least one contact person. This is optional.
 
+```js
+"contacts": [
+  {"name": "Barney Rubble", "email": "b@rubble.com"}
+],
+```
+
+Properties:
 * __`name`__ - (required) The contact person's name
 * __`email`__ - (required) The contact person's email address
 
@@ -198,6 +215,21 @@ Each community resource should have at least one contact person. This is optiona
 
 Resources may have upcoming events. These are optional.
 
+```js
+"events": [
+  {
+    "id": "mappingusa2021",
+    "i18n": true,
+    "name": "Mapping USA 2021",
+    "description": "This virtual event is a celebration of all things OpenStreetMap and our community. This year, we will take a virtual road trip through OpenStreetMap across the United States.",
+    "where": "online",
+    "when": "2021-may-20",
+    "url": "https://wiki.openstreetmap.org/wiki/United_States/Events/MappingUSA"
+  }
+]
+```
+
+Properties:
 * __`i18n`__ - (optional) if true, `name`, `description` and `where` will be translated
 * __`id`__ - (required if `i18n=true`) A unique identifier for the event
 * __`name`__ - (required) Name of the event
