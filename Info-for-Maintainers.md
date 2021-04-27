@@ -46,12 +46,20 @@ You don't need to know all of this if you just want to contribute to the index!
 
 &nbsp;
 
+## Testing your changes locally
+
+- `npm run local`
+  - Creates a folder `docs-local/` with an `index.html` and `completeFeatureCollection.json` for testing
+  - Starts a server listening on `http://localhost:8081`
+  - You can now browse to that address and see your changes in action.
+
+
+&nbsp;
+
 ## Releasing
 
 - `npm run dist`
   - Takes a few seconds and generates all the files in `dist/*`
-  - The semantic version number of the project is updated automatically:
-  `major.minor.patch` where patch is the date in `yyyymmdd` format
   - Make sure to check in code when done, with something like `git add . && git commit -m 'npm run dist'`
   - Projects which pull osm-community-index data from GitHub (such as <https://openstreetmap.community>) will appear updated soon after `npm run dist`
   - Other downstream projects may pull from `dist/*` too

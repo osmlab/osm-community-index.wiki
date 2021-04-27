@@ -3,6 +3,7 @@
 
 ## For Contributors
 - [Contributing to the index](Contributing)
+- [Translations](Translations)
 
 ## Advanced Topics
 - [Feature Files (geofences)](Feature-Files)

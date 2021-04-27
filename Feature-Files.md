@@ -7,6 +7,8 @@ Each feature file defines a custom region (aka [geofence](https://en.wikipedia.o
   - `north-america/quebec.geojson`
   - and so on…
 
+&nbsp;
+
 ### File contents
 
 Each file should contain a single GeoJSON `Feature`.  (Note: A `FeatureCollection` containing a single `Feature` is ok too - the build script can handle this.)

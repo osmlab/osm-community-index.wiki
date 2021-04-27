@@ -21,15 +21,14 @@ Each JSON file contains a block of metadata like:
 ```js
 
 "_meta": {
-  "version": "4.0.20210425",
+  "version": "4.0.0",
   "generated": "2021-04-25T17:29:39.901Z",
   "url": "https://raw.githubusercontent.com/osmlab/osm-community-index/main/dist/resources.json",
   "hash": "b92101cb2f8b4223790b1cf4974f8998"
 }
 ```
 
-- `version` - the semantic version of project when the file was generated:
-  `major.minor.patch` where patch is the date in `yyyymmdd` format
+- `version` - the semantic version of project when the file was generated
 - `generated` - the date that the file was generated
 - `url` - source url where the file is available
 - `hash` - MD5 hash of the file
