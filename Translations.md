@@ -1,7 +1,24 @@
-All community resources automatically support localization of the
-`name`, `description`, and `extendedDescription` text.  These fields
-should be written in US English.
+Translations are managed using the [Transifex](https://www.transifex.com/projects/p/id-editor/) platform.
+After signing up, you can go to [iD's project page](https://www.transifex.com/projects/p/id-editor/),
+select a language and click **Translate** to start translating.
 
+The translation strings for this project are located in a resource called
+[**community**](https://www.transifex.com/openstreetmap/id-editor/community/).
+
+&nbsp;
+
+#### What to translate
+
+All community resources automatically support localization of the `name`, `description`, and `extendedDescription` text.
+These fields should be written in US English.
+
+```js
+"strings": {
+  "name": "Bay Area OpenStreetMappers",
+  "description": "Improve OpenStreetMap in the Bay Area",
+  "extendedDescription": "This group is about growing the OpenStreetMap community here in the Bay Area. Our events are open to everyone, from open source enthusiasts, cyclists, GIS professionals, geocachers, and beyond. Anyone and everyone who is interested in maps, map making and free map data is welcome to join our group as well as attend our events."
+}
+```
 
 If a resource includes events, you can choose whether to write the
 `name`, `description`, and `where` fields in your local language, or
@@ -26,9 +43,3 @@ values (useful for events with a wider audience).
 }
 ```
 
-Translations are managed using the [Transifex](https://www.transifex.com/projects/p/id-editor/) platform.
-After signing up, you can go to [iD's project page](https://www.transifex.com/projects/p/id-editor/),
-select a language and click **Translate** to start translating.
-
-The translation strings for this project are located in a resource called
-[**community**](https://www.transifex.com/openstreetmap/id-editor/community/).

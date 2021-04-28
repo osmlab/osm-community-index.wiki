@@ -111,8 +111,9 @@ The "locations" can be any of the following:
 &nbsp;
 
 #### `type` (required)
+#### `account` (optional)
 
-Each resource must have a `type`. The following values are supported:
+Each resource must have a `type`.  The following values are supported:
 
 Type | Icon | Description
 :--- | :--- | :----------
@@ -167,16 +168,19 @@ Properties:
 
 Also, all string properties support the following _replacement tokens_:
 
-* __`{account}`__ - Will be replaced with the `account` value
+* __`{account}`__ - Will be replaced with the `account` value<br/>
 (e.g. "The {account} mailing list" -> "The talk-et mailing list")
-* __`{community}`__ - Will be replaced with the `community` value
+* __`{community}`__ - Will be replaced with the `community` value<br/>
 (e.g. "{community} on Facebook" -> "OpenStreetMap Ethiopia on Facebook")
-* __`{url}`__ - Will be replaced with the `url` value
+* __`{url}`__ - Will be replaced with the `url` value<br/>
 (e.g. "Visit {url} to learn more" -> "Visit `http://example.com` to learn more ")
-* __`{signupUrl}`__ - Will be replaced with the `signupUrl` value
+* __`{signupUrl}`__ - Will be replaced with the `signupUrl` value<br/>
 (e.g. "Signup at {signupUrl}" -> "Sign up at `http://example.com` ")
 
-Many resource types support _default string values_ found in [`defaults.json`](https://github.com/osmlab/osm-community-index/blob/main/defaults.json), for example:
+
+##### String Defaults
+
+Most resource types support _default string values_.  These can be found in [`defaults.json`](https://github.com/osmlab/osm-community-index/blob/main/defaults.json), for example:
 ```js
 "facebook": {
   "name": "{community} on Facebook",
@@ -191,7 +195,7 @@ Many resource types support _default string values_ found in [`defaults.json`](h
 …
 ```
 
-Although all string properties are optional, **each resource must be able to resolve a `name` and `description`**, either by specifying these strings directly or generating them from default values and replacement tokens.
+Although all string properties are optional, **each resource must be able to resolve a `name`, `description`, and `url`**, either by specifying these strings directly or generating them from default values and replacement tokens.
 
 &nbsp;
 
