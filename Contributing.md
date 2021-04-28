@@ -7,7 +7,7 @@ There are 2 kinds of files in this project:
 
 &nbsp;
 
-### tl;dr
+## tl;dr
 
 To add your community resource to the index:
 
@@ -24,7 +24,7 @@ To add your community resource to the index:
 
 &nbsp;
 
-### Resources
+## Resource Files
 
 These are `*.json` files found under the `resources/` folder.
 Each resource file contains a single JSON object with information about the community resource.
@@ -65,7 +65,7 @@ Here are the properties that a resource file can contain:
 
 * __`id`__ - (required) A unique identifier for the resource.
 * __`locationSet`__ - (required) Where the community resource is active ([see below for details](#locationset-required)).
-* __`type`__ - (required) Type of community resource ([see below for list](#type-required)).
+* __`type`__ - (required) Type of community resource ([see below for list](#type-required-account-optional)).
 * __`account`__ - (optional) String containing the account information (e.g. `talk-af`)
 * __`languageCodes`__ - (optional) Array of [two letter](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [three letter](https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes) spoken by this community
 * __`order`__ - (optional) When several resources with same geography are present, this adjusts the display order (default = 0, higher numbers display more prominently)
@@ -75,7 +75,7 @@ Here are the properties that a resource file can contain:
 
 &nbsp;
 
-#### `locationSet` (required)
+### `locationSet` (required)
 
 Each item requires a `locationSet` to define where the resource is available.  You can define the `locationSet` as an Object with `include` and `exclude` properties:
 
@@ -110,8 +110,7 @@ The "locations" can be any of the following:
 
 &nbsp;
 
-#### `type` (required)
-#### `account` (optional)
+### `type` (required), `account` (optional)
 
 Each resource must have a `type`.  The following values are supported:
 
@@ -143,7 +142,7 @@ Type | Icon | Description
 
 &nbsp;
 
-#### `strings` (required)
+### `strings` (required)
 
 The `strings` object contains text strings that describe the community resource.
 Strings should be supplied in US English, and they will be sent to Transifex for translation to other languages.
@@ -178,7 +177,7 @@ Also, all string properties support the following _replacement tokens_:
 (e.g. "Signup at {signupUrl}" -> "Sign up at `http://example.com` ")
 
 
-##### String Defaults
+#### String Defaults
 
 Most resource types support _default string values_.  These can be found in [`defaults.json`](https://github.com/osmlab/osm-community-index/blob/main/defaults.json), for example:
 ```js
@@ -199,7 +198,7 @@ Although all string properties are optional, **each resource must be able to res
 
 &nbsp;
 
-#### `contacts` (optional)
+### `contacts` (optional)
 
 Each community resource should have at least one contact person. This is optional.
 
@@ -215,7 +214,7 @@ Properties:
 
 &nbsp;
 
-#### `events` (optional)
+### `events` (optional)
 
 Resources may have upcoming events. These are optional.
 
