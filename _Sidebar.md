@@ -7,7 +7,7 @@
 - [Translations](Translations)
 
 ## For Developers
-Information for developers using the name-suggestion-index in another project.
+Information for developers using the osm-community-index in another project.
 - [Distributed Files](Distributed-Files)
 - [Downloading the Data](Downloading-the-Data)
 
