@@ -1,9 +1,10 @@
 ## File List
 
 The files under `dist/*` are generated:
+- `defaults.json` - A JSON object containing _only_ the default strings
 - `resources.json` - A JSON object containing _only_ the community resources
 - `featureCollection.json` - A GeoJSON FeatureCollection containing _only_ the custom Features
-- `completeFeatureCollection.json` - A GeoJSON FeatureCollection of _all_ Features, each with available resources included in a `resources` property.
+- `completeFeatureCollection.json` - A GeoJSON FeatureCollection of _all_ Features, each with available resources included in a `resources` property, and all text strings and urls resolved.
 - `img/*` - SVG logos for all the resource types
 
 > <br></br>
@@ -22,9 +23,9 @@ Each JSON file contains a block of metadata like:
 
 "_meta": {
   "version": "4.0.0",
-  "generated": "2021-04-25T17:29:39.901Z",
+  "generated": "2021-04-30T19:23:30.767Z",
   "url": "https://raw.githubusercontent.com/osmlab/osm-community-index/main/dist/resources.json",
-  "hash": "b92101cb2f8b4223790b1cf4974f8998"
+  "hash": "5141db2990c4fb8105b96a1eab0d025d"
 }
 ```
 
