@@ -67,7 +67,7 @@ Here are the properties that a resource file can contain:
 * __`locationSet`__ - (required) Where the community resource is active ([see below for details](#locationset-required)).
 * __`type`__ - (required) Type of community resource ([see below for list](#type-required-account-optional)).
 * __`account`__ - (optional) String containing the account information (e.g. `talk-af`)
-* __`languageCodes`__ - (optional) Array of [two letter](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [three letter](https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes) spoken by this community
+* __`languageCodes`__ - (optional) Array of [two letter](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) or [three letter](https://en.wikipedia.org/wiki/List_of_ISO_639-3_codes) codes for languages spoken by this community
 * __`order`__ - (optional) When several resources with same geography are present, this adjusts the display order (default = 0, higher numbers display more prominently)
 * __`strings`__ - (required) Text strings describing this resource ([see below for details](#strings-required)).
 * __`contacts`__ - (optional) Contact information for people who are responsible for the resource ([see below for details](#contacts-optional)).
