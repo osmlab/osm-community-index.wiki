@@ -49,13 +49,13 @@ Resource files look like this:
   ],
   "events": [
     {
-      "id": "mappingusa2021",
+      "id": "mappingusa2022",
       "i18n": true,
-      "name": "Mapping USA 2021",
+      "name": "Mapping USA 2022",
       "description": "This virtual event is a celebration of all things OpenStreetMap and our community. This year, we will take a virtual road trip through OpenStreetMap across the United States.",
       "where": "online",
-      "when": "2021-may-20",
-      "url": "https://wiki.openstreetmap.org/wiki/United_States/Events/MappingUSA"
+      "when": "2022-nov-10",
+      "url": "https://pretix.eu/openstreetmapus/wcna-mappingusa/"
     }
   ]
 }
@@ -127,6 +127,7 @@ Type | Icon | Description
  `irc` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/irc.svg"/> </sub> | An IRC channel.<br/>`url` should be a clickable web join link, server details can go in `description`.<br/>`account` should contain the channel name (without leading '#').
  `linkedin` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/linkedin.svg"/> </sub> | A [LinkedIn](https://linkedin.com) organization.<br/>`account` should contain the organization name.
  `mailinglist` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/mailinglist.svg"/> </sub> | A mailing list.<br/>`url` should be a link to the listinfo page, e.g. `https://lists.openstreetmap.org/listinfo/talk-et`.<br/>`account` should contain the mailing list name (e.g. 'talk-et').
+ `mastodon` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/mastodon.svg"/> </sub> | A [Mastodon](https://joinmastodon.org/) account.<br/>`url` should be a link to the server and account page, e.g. `https://en.osm.town/@osm_be`
  `matrix` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/matrix.svg"/> </sub> | A [Matrix](https://matrix.org/) chat, e.g. [Riot Chat](https://matrix.org/docs/projects/client/riot.html).<br/>For resources available via the `matrix.org` server, `account` should contain the room or community identifier (with leading '#' or '+' as needed).
  `meetup` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/meetup.svg"/> </sub> | A [Meetup](https://www.meetup.com/) group.<br/>`account` should contain the group account name.
  `newsletter` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/newsletter.svg"/> </sub> | A newsletter that people can subscribe to.<br/>`url` should link to information about the newsletter.
