@@ -155,6 +155,7 @@ Strings should be supplied in US English, and they will be sent to Transifex for
 ```js
 "strings": {
   "community": "OpenStreetMap US",
+  "communityID": "openstreetmapus",
   "description": "All are welcome! Sign up at {signupUrl}",
   "signupUrl": "https://slack.openstreetmap.us/",
   "url": "https://osmus.slack.com"
@@ -163,6 +164,7 @@ Strings should be supplied in US English, and they will be sent to Transifex for
 
 Properties:
 * __`community`__ - (optional) Display name for the community (e.g. "OpenStreetMap Ethiopia")
+* __`communityID`__ - (generated - do not edit) A simplified version of the name, used as a translation key (e.g. "openstreetmapethiopia")
 * __`name`__ - (optional) Display name for this community resource (e.g. "OpenStreetMap Ethiopia on Facebook")
 * __`description`__ - (optional) One line description of the community resource
 * __`extendedDescription`__ - (optional) Longer description of the community resource
@@ -225,13 +227,13 @@ Resources may have upcoming events. These are optional.
 ```js
 "events": [
   {
-    "id": "mappingusa2021",
+    "id": "mappingusa2022",
     "i18n": true,
-    "name": "Mapping USA 2021",
-    "description": "This virtual event is a celebration of all things OpenStreetMap and our community. This year, we will take a virtual road trip through OpenStreetMap across the United States.",
+    "name": "Mapping USA 2022",
+    "description": "Join us for a free virtual conference in celebration of the Wiki and OpenStreetMap communities across North America!",
     "where": "online",
-    "when": "2021-may-20",
-    "url": "https://wiki.openstreetmap.org/wiki/United_States/Events/MappingUSA"
+    "when": "2022-nov-10",
+    "url": "https://pretix.eu/openstreetmapus/wcna-mappingusa/"
   }
 ]
 ```
