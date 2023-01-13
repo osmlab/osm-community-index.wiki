@@ -143,6 +143,7 @@ Type | Icon | Description
  `xmpp` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/xmpp.svg"/> </sub> | An XMPP/Jabber channel.<br/>`url` should be a clickable web join link, server details can go in `description`.
  `youthmappers` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/youthmappers.svg"/> </sub> | A [YouthMappers](https://www.youthmappers.org/) chapter.
  `youtube` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/youtube.svg"/> </sub> | A [YouTube](https://youtube.com) channel.<br/>`account` should contain the channel name.
+ `zulip` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/zulip.svg"/> </sub> | A [Zulip](https://zulip.com/) group chat.<br/>`url` should contain the group chat link.
 
 &nbsp;
 
