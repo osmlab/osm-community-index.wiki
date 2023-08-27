@@ -13,7 +13,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) version 10 or newer
+- [Node.js](https://nodejs.org/) version 16 or newer
 - [`git`](https://www.atlassian.com/git/tutorials/install-git/) for your platform
 
 
@@ -64,7 +64,7 @@ You don't need to know all of this if you just want to contribute to the index!
   - Projects which pull osm-community-index data from GitHub (such as <https://openstreetmap.community>) will appear updated soon after `npm run dist`
   - Other downstream projects may pull from `dist/*` too
 
-To publish an official release, follow the steps in the [Release Checklist](Release-Checklist).
+To publish an official release, follow the steps in the [Release Checklist](https://github.com/osmlab/osm-community-index/blob/main/RELEASE.md).
   - Official releases are stable forever and available via NPM or on CDNs like JSDelivr
   - Projects which pull osm-community-index from NPM or a CDN (such as RapiD) will appear updated soon after publishing
   - Publishing the code to NPM requires rights to run `npm publish`
