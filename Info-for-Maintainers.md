@@ -66,7 +66,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 To publish an official release, follow the steps in the [Release Checklist](https://github.com/osmlab/osm-community-index/blob/main/RELEASE.md).
   - Official releases are stable forever and available via NPM or on CDNs like JSDelivr
-  - Projects which pull osm-community-index from NPM or a CDN (such as [Rapid](https://rapideditor.org/) will appear updated soon after publishing
+  - Projects which pull osm-community-index from NPM or a CDN (such as [Rapid](https://rapideditor.org/)) will appear updated soon after publishing
   - Publishing the code to NPM requires rights to run `npm publish`
 
 
