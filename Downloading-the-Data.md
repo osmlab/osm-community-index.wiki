@@ -12,6 +12,7 @@ https://raw.githubusercontent.com/osmlab/osm-community-index/v5.7.0/dist/complet
 Via JSDelivr CDN <sub><sup>([docs](https://www.jsdelivr.com/))</sup></sub>:
 ```js
 https://cdn.jsdelivr.net/npm/osm-community-index@{semver}/{path to file}
+https://cdn.jsdelivr.net/npm/osm-community-index@5/dist/completeFeatureCollection.json
 https://cdn.jsdelivr.net/npm/osm-community-index@5.7/dist/completeFeatureCollection.json
 ```
 
