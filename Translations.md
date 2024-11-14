@@ -1,9 +1,9 @@
-Translations are managed using the [Transifex](https://www.transifex.com/projects/p/id-editor/) platform.
-After signing up, you can go to [iD's project page](https://www.transifex.com/projects/p/id-editor/),
+Translations are managed using the [Transifex](https://explore.transifex.com/openstreetmap/id-editor/) platform.
+After signing up, you can go to [iD's project page](https://app.transifex.com/openstreetmap/id-editor/dashboard/),
 select a language and click **Translate** to start translating.
 
 The translation strings for this project are located in a resource called
-[**community**](https://www.transifex.com/openstreetmap/id-editor/community/).
+[**community**](https://app.transifex.com/openstreetmap/id-editor/community/).
 
 &nbsp;
 
