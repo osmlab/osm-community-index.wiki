@@ -3,6 +3,7 @@
 
 ## For Contributors
 - [Contributing to the index](Contributing)
+- [Resource Types](Resource-Types)
 - [Feature Files (geofences)](Feature-Files)
 - [Translations](Translations)
 
