@@ -1,8 +1,13 @@
+Each resource must have a `type` value. The `type` mostly controls what icon and default text that the resource can use.
 
+Some resource types also expect a `account` property.
+
+Here is the current list of supported resource types:
 
 Type | Icon | Description
 :--- | :--- | :----------
  `aparat` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/aparat.svg"/> </sub> | An [Aparat](https://www.aparat.com/) video channel.<br/>`account` should contain the channel name.
+ `bluesky` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/bluesky.svg"/> </sub> | A [Bluesky](https://bsky.app) account.<br/>`account` should contain account handle, including domain (without leading '@', e.g. 'openstreetmap.bsky.social').
  `discord` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/discord.svg"/> </sub> | A [Discord](https://discordapp.com/) chat server.<br/>`account` should contain the server name.
  `discourse` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/discourse.svg"/> </sub> | A [Discourse](https://www.discourse.org/) forum.<br/>For forums hosted on https://community.openstreetmap.org, `account` should contain the forum identifier number or string.
  `facebook` | <sub><img width="30" src="https://cdn.jsdelivr.net/gh/osmlab/osm-community-index@main/dist/img/facebook.svg"/> </sub> | A [Facebook](https://facebook.com) group/account.<br/>`account` should contain the group/account name.
