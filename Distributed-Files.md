@@ -22,10 +22,10 @@ Each JSON file contains a block of metadata like:
 ```js
 
 "_meta": {
-  "version": "5.7.0",
-  "generated": "2024-05-24T15:54:28.315Z",
-  "url": "https://raw.githubusercontent.com/osmlab/osm-community-index/main/dist/resources.json",
-  "hash": "4700c9ef9021856da926b75a06763e76"
+    "version": "5.9.0",
+    "generated": "2024-12-16T16:06:28.062Z",
+    "url": "https://raw.githubusercontent.com/osmlab/osm-community-index/main/dist/resources.json",
+    "hash": "44236de9de1d2bb48352d56c243ea0b6"
 }
 ```
 
