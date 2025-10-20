@@ -1,6 +1,6 @@
 ## File List
 
-The files under `dist/*` are generated:
+The files under `./dist/json/*` are generated:
 - `defaults.json` - A JSON object containing _only_ the default strings
 - `resources.json` - A JSON object containing _only_ the community resources
 - `featureCollection.json` - A GeoJSON FeatureCollection containing _only_ the custom Features
@@ -24,7 +24,7 @@ Each JSON file contains a block of metadata like:
 "_meta": {
     "version": "5.9.0",
     "generated": "2024-12-16T16:06:28.062Z",
-    "url": "https://raw.githubusercontent.com/osmlab/osm-community-index/main/dist/resources.json",
+    "url": "https://raw.githubusercontent.com/osmlab/osm-community-index/main/dist/json/resources.json",
     "hash": "44236de9de1d2bb48352d56c243ea0b6"
 }
 ```
