@@ -9,16 +9,22 @@ There are 2 kinds of files in this project:
 
 ## tl;dr
 
+This project uses **Bun** as our development environment.
+- Check out the [Bun Docs](https://bun.com/docs) to learn more.
+- (It's similar to other JavaScript tools like Node/Jest/Esbuild/Vite, so knowing any of those already will help you a lot).
+- Bun supports both JavaScript and TypeScript.
+- It is totally optional to install this.  You can just change the files and we will take care of rebuilding the project.
+
 To add your community resource to the index:
 
 * Add resource `.json` files under the `resources/` folder
   * Each file contains info about what the resource is (slack, forum, mailinglist, facebook, etc.)
   * Each file also contains info about which locations the resource is active. The locations can be country or region codes, points, or custom `.geojson` files in the `features/*` folder.
   * You can copy and change an existing file to get started.
-* run `npm install`
-* run `npm run test`
+* run `bun install`
+* run `bun run all`
   * This will check the files for errors and make them pretty.
-  * If you don't have Node installed, you can skip this step and we will do it for you.
+  * If you don't have Bun installed, you can skip these step and we will do it for you.
 * If there are no errors, submit a pull request.
 
 
