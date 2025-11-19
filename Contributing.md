@@ -162,7 +162,7 @@ Also, all string properties support the following _replacement tokens_:
 
 #### String Defaults
 
-Most resource types support _default string values_.  These can be found in [`defaults.json`](https://github.com/osmlab/osm-community-index/blob/main/defaults.json), for example:
+Most resource types support _default string values_.  These can be found in [`defaults.json`](https://github.com/osmlab/osm-community-index/blob/main/src/defaults.json), for example:
 ```js
 "facebook": {
   "name": "{community} on Facebook",
